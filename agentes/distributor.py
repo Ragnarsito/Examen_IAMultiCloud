@@ -5,7 +5,9 @@ from agentes.clientes import Cliente
 AGENTE = "DistributorAgent"
 INSTRUCCION = """Eres DistributorAgent de una distribuidora de congelados. Te entregan una
 decision ya calculada. Explicala en dos frases simples en espanol. No cambies cifras
-y habla de "cantidad recomendada", nunca de cantidad optima."""
+y habla de "cantidad recomendada", nunca de cantidad optima.
+La posicion de inventario no es la bodega: incluye lo que viene en camino y resta
+lo que se debe a clientes. La cantidad recomendada es objetivo menos posicion (minimo 0)."""
 
 
 def leer_estado(api: Cliente) -> dict:
@@ -47,10 +49,19 @@ def decidir_compra(mensaje: str, demanda: float, lead_time: int, estado: dict,
     return {"ajuste": ajuste, "calculo": calculo}
 
 
+def datos_para_explicar(calculo: dict) -> dict:
+    """Solo las cifras necesarias y con nombres sin ambiguedad para el modelo."""
+    return {
+        "nivel_objetivo": calculo["nivel_objetivo"],
+        "posicion_de_inventario": calculo["posicion_inventario"],
+        "cantidad_recomendada": calculo["cantidad_recomendada"],
+    }
+
+
 def explicar(decision: dict) -> tuple[str, int, bool]:
     """Devuelve (explicacion, tokens, fallback)."""
     try:
-        texto, tokens = llm.preguntar(AGENTE, INSTRUCCION, str(decision["calculo"]))
+        texto, tokens = llm.preguntar(AGENTE, INSTRUCCION, str(datos_para_explicar(decision["calculo"])))
         return texto.strip(), tokens, False
     except llm.ModeloNoDisponible:
         c = decision["calculo"]

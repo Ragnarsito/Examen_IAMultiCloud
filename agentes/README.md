@@ -50,10 +50,11 @@ fábrica; lo confirmado queda en `parsed.confirmed_qty`.
 
 ## Sin probar o pendiente
 
-- Azure: ninguna llamada real todavía. Sin las variables `AZURE_*`, Analytics,
-  Distributor y Orchestrator usan reglas fijas y `fallback_used` sale `true`.
+- Azure: probado en local con `gpt-4.1-mini` en Foundry. Sin las variables
+  `AZURE_*`, Analytics, Distributor y Orchestrator usan reglas fijas.
 - Cloud Run: la imagen nueva no se ha construido ni desplegado. Necesita
   `GOOGLE_GENAI_USE_VERTEXAI`, `GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION`,
   `GEMINI_MODEL`, la API key y una cuenta de servicio con acceso a Vertex AI.
 - Gemini: en pruebas tardó de 4 a más de 20 s y hubo un rechazo por cupo.
+- Un `decidir` completo (Gemini y Azure) llegó a tardar 28 s.
 - `/order` y `/dispatch` no tienen `request_id`, por eso no se reintentan.

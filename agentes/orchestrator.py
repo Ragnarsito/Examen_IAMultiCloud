@@ -14,7 +14,8 @@ from agentes.clientes import ErrorDeServicio, api_privada, servicio_gcp
 
 AGENTE = "OrchestratorAgent"
 INSTRUCCION = """Eres OrchestratorAgent. Resume en dos frases en espanol lo que paso en
-esta semana de la cadena de suministro, usando solo los datos entregados."""
+esta semana de la cadena de suministro, usando solo los datos entregados.
+La posicion de inventario no es la bodega: incluye lo que viene en camino."""
 
 
 def ronda(mensaje: str, atraso: bool = False, avanzar: bool = False,
@@ -81,7 +82,15 @@ def ronda(mensaje: str, atraso: bool = False, avanzar: bool = False,
         return traza
 
     try:
-        resumen = {k: v for k, v in traza.items() if k != "api_calls"}
+        fabrica = traza.get("fabrica", {})
+        resumen = {
+            "semana": traza["semana"],
+            "pedido_del_minorista": traza["pedido_minorista"],
+            "despacho_al_minorista": traza.get("despacho"),
+            "compra_a_fabrica": distributor.datos_para_explicar(decision["calculo"]),
+            "respuesta_de_fabrica": {k: fabrica.get(k) for k in
+                                     ("confirmed_qty", "lead_time_weeks", "status")},
+        }
         traza["resultado"] = llm.preguntar(AGENTE, INSTRUCCION, json.dumps(resumen))[0].strip()
     except llm.ModeloNoDisponible:
         traza["fallbacks"].append("orchestrator")
