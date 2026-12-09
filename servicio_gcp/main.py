@@ -1,9 +1,14 @@
+import logging
 import os
 from typing import Optional
 
 from fastapi import Depends, FastAPI, HTTPException, Security
 from fastapi.security import APIKeyHeader
 from pydantic import BaseModel, Field
+
+import agentes_gcp
+
+log = logging.getLogger("chaintwin.gcp")
 
 GCP_API_KEY = os.getenv("CHAINTWIN_GCP_API_KEY", "dev-external-gcp-key-2026")
 api_key_header = APIKeyHeader(name="X-GCP-API-Key", auto_error=False)
@@ -44,63 +49,72 @@ def health_check():
 
 
 @app.post("/market/interpret", dependencies=[Depends(verify_gcp_key)])
-def interpret_market_signal(req: MarketMessageRequest):
+async def interpret_market_signal(req: MarketMessageRequest):
     """
     Endpoint invocado por OrchestratorAgent (Azure).
-    Mock determinista inicial: reemplazar por llamada a MarketAgent (Vertex AI Gemini).
+    MarketAgent (Gemini) interpreta el mensaje; la cantidad se calcula aqui.
+    Si Gemini falla responde 503 para que quien llama aplique su fallback.
     """
-    text = req.message.lower()
-    multiplier = 1.0
-    urgency = "normal"
-    needs_clarification = False
+    try:
+        lectura, tokens = await agentes_gcp.leer_mercado(req.message, req.base_demand)
+    except Exception as e:
+        log.warning("MarketAgent fallo: %s", type(e).__name__)
+        raise HTTPException(status_code=503, detail="MarketAgent no disponible")
 
-    if any(k in text for k in ("triple", "ola de calor", "35", "feriado", "18")):
-        multiplier = 3.0
-        urgency = "alta"
-    elif any(k in text for k in ("doble", "quede pato", "quedé pato", "al tiro", "chupete")):
-        multiplier = 2.0
-        urgency = "alta"
-    elif any(k in text for k in ("unas cuantas", "por ahi", "no se", "quizas")):
-        needs_clarification = True
-        urgency = "ambigua"
+    if lectura.cantidad_explicita is not None and not lectura.necesita_aclaracion:
+        cantidad = min(max(lectura.cantidad_explicita, 0), 10000)
+        multiplicador = round(cantidad / req.base_demand, 2)
+    else:
+        multiplicador = min(max(lectura.multiplicador, 0.0), 10.0)
+        cantidad = min(int(round(req.base_demand * multiplicador)), 10000)
 
-    estimated_qty = int(round(req.base_demand * multiplier))
     return {
         "agent": "MarketAgent",
         "cloud": "GCP-CloudRun",
-        "mode": "mock_until_vertex_integration",
+        "mode": "vertex_gemini",
         "week": req.week,
         "sku": req.sku,
         "parsed_order": {
-            "quantity": estimated_qty,
-            "demand_multiplier": multiplier,
-            "urgency": urgency,
-            "needs_clarification": needs_clarification,
+            "quantity": cantidad,
+            "demand_multiplier": multiplicador,
+            "urgency": lectura.urgencia,
+            "needs_clarification": lectura.necesita_aclaracion,
         },
+        "usage": {"total_tokens": tokens},
     }
 
 
 @app.post("/factory/produce", dependencies=[Depends(verify_gcp_key)])
-def factory_produce(req: FactoryProduceRequest):
+async def factory_produce(req: FactoryProduceRequest):
     """
     Endpoint invocado por OrchestratorAgent (Azure).
-    Mock determinista inicial: reemplazar por llamada a FactoryAgent (Vertex AI Gemini).
+    Capacidad y plazo son reglas fijas; FactoryAgent (Gemini) solo redacta el aviso.
     """
     max_weekly_capacity = 200
     confirmed_qty = min(req.requested_qty, max_weekly_capacity)
     lead_time_weeks = 4 if req.simulate_delay else 2
     status = "DELAYED" if req.simulate_delay else "CONFIRMED"
 
+    mode, message, tokens = "vertex_gemini", "", 0
+    try:
+        message, tokens = await agentes_gcp.redactar_fabrica(
+            f"Pedido: {req.requested_qty}. Confirmado: {confirmed_qty}. "
+            f"Plazo en semanas: {lead_time_weeks}. Estado: {status}."
+        )
+    except Exception as e:
+        log.warning("FactoryAgent fallo: %s", type(e).__name__)
+        mode = "fallback_rules"
+
     return {
         "agent": "FactoryAgent",
         "cloud": "GCP-CloudRun",
-        "mode": "mock_until_vertex_integration",
+        "mode": mode,
         "week": req.week,
         "sku": req.sku,
         "requested_qty": req.requested_qty,
         "confirmed_qty": confirmed_qty,
         "lead_time_weeks": lead_time_weeks,
         "status": status,
+        "message": message.strip(),
+        "usage": {"total_tokens": tokens},
     }
-
-
