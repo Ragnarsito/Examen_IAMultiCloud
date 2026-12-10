@@ -1,0 +1,7202 @@
+[
+ {
+  "id": "normal-001",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Pedido habitual para esta semana",
+   "estado": {
+    "week": 17,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-002",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 18,
+    "stock": 100,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 35
+  }
+ },
+ {
+  "id": "normal-003",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 60 unidades de helado",
+   "estado": {
+    "week": 3,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 195
+  }
+ },
+ {
+  "id": "normal-004",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 16,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 60
+  }
+ },
+ {
+  "id": "normal-005",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 120 unidades",
+   "estado": {
+    "week": 13,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 4.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 240
+  }
+ },
+ {
+  "id": "normal-006",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Pedido habitual para esta semana",
+   "estado": {
+    "week": 18,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 50
+  }
+ },
+ {
+  "id": "normal-007",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Quiero 120 cajas para el fin de semana",
+   "estado": {
+    "week": 12,
+    "stock": 60,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 6.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 275
+  }
+ },
+ {
+  "id": "normal-008",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 18,
+    "stock": 100,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 95
+  }
+ },
+ {
+  "id": "normal-009",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 17,
+    "stock": 40,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 103
+  }
+ },
+ {
+  "id": "normal-010",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 17,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 135
+  }
+ },
+ {
+  "id": "normal-011",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 17,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 135
+  }
+ },
+ {
+  "id": "normal-012",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 16,
+    "stock": 25,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 125
+  }
+ },
+ {
+  "id": "normal-013",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 18,
+    "stock": 40,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 95
+  }
+ },
+ {
+  "id": "normal-014",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 14,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 45
+  }
+ },
+ {
+  "id": "normal-015",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 20,
+    "stock": 100,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-016",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 35 unidades",
+   "estado": {
+    "week": 16,
+    "stock": 100,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.4,
+   "cantidad_mercado": 35,
+   "lead_time_semanas": 2,
+   "quantity": 5
+  }
+ },
+ {
+  "id": "normal-017",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 11,
+    "stock": 100,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 65
+  }
+ },
+ {
+  "id": "normal-018",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Quiero 20 cajas para el fin de semana",
+   "estado": {
+    "week": 14,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.67,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-019",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 4,
+    "stock": 25,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 65
+  }
+ },
+ {
+  "id": "normal-020",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 3,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 28
+  }
+ },
+ {
+  "id": "normal-021",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Pedido habitual para esta semana",
+   "estado": {
+    "week": 7,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 35
+  }
+ },
+ {
+  "id": "normal-022",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Quiero 120 cajas para el fin de semana",
+   "estado": {
+    "week": 12,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.4,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 353
+  }
+ },
+ {
+  "id": "normal-023",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 5,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-024",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Lo mismo que la semana pasada",
+   "estado": {
+    "week": 17,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 50
+  }
+ },
+ {
+  "id": "normal-025",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Lo mismo que la semana pasada",
+   "estado": {
+    "week": 10,
+    "stock": 150,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-026",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 15 unidades de helado",
+   "estado": {
+    "week": 4,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-027",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 15 unidades",
+   "estado": {
+    "week": 17,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.75,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-028",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 4,
+    "stock": 100,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-029",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Lo mismo que la semana pasada",
+   "estado": {
+    "week": 19,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-030",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 60 unidades",
+   "estado": {
+    "week": 8,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 165
+  }
+ },
+ {
+  "id": "normal-031",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 20 unidades de helado",
+   "estado": {
+    "week": 2,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.4,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-032",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 80 unidades de helado",
+   "estado": {
+    "week": 1,
+    "stock": 10,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.67,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 200
+  }
+ },
+ {
+  "id": "normal-033",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Lo mismo que la semana pasada",
+   "estado": {
+    "week": 6,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-034",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 13,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-035",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Quiero 45 cajas para el fin de semana",
+   "estado": {
+    "week": 14,
+    "stock": 40,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.5,
+   "cantidad_mercado": 45,
+   "lead_time_semanas": 2,
+   "quantity": 100
+  }
+ },
+ {
+  "id": "normal-036",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 4,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-037",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Pedido habitual para esta semana",
+   "estado": {
+    "week": 8,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 45
+  }
+ },
+ {
+  "id": "normal-038",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 6,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 120
+  }
+ },
+ {
+  "id": "normal-039",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 60 unidades de helado",
+   "estado": {
+    "week": 9,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 30
+  }
+ },
+ {
+  "id": "normal-040",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Quiero 35 cajas para el fin de semana",
+   "estado": {
+    "week": 18,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.88,
+   "cantidad_mercado": 35,
+   "lead_time_semanas": 2,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "normal-041",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 4,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 20,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 115
+  }
+ },
+ {
+  "id": "normal-042",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Pedido habitual para esta semana",
+   "estado": {
+    "week": 11,
+    "stock": 40,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 95
+  }
+ },
+ {
+  "id": "normal-043",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 35 unidades",
+   "estado": {
+    "week": 9,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.4,
+   "cantidad_mercado": 35,
+   "lead_time_semanas": 2,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "normal-044",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 2,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 60
+  }
+ },
+ {
+  "id": "normal-045",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Pedido habitual para esta semana",
+   "estado": {
+    "week": 18,
+    "stock": 200,
+    "backlog": 60,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-046",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Repita el pedido normal",
+   "estado": {
+    "week": 20,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 128
+  }
+ },
+ {
+  "id": "normal-047",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 45 unidades de helado",
+   "estado": {
+    "week": 14,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 20,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.12,
+   "cantidad_mercado": 45,
+   "lead_time_semanas": 2,
+   "quantity": 168
+  }
+ },
+ {
+  "id": "normal-048",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Quiero 35 cajas para el fin de semana",
+   "estado": {
+    "week": 12,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.17,
+   "cantidad_mercado": 35,
+   "lead_time_semanas": 2,
+   "quantity": 60
+  }
+ },
+ {
+  "id": "normal-049",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 11,
+    "stock": 40,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 80
+  }
+ },
+ {
+  "id": "normal-050",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 19,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 85
+  }
+ },
+ {
+  "id": "normal-051",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 4,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 155
+  }
+ },
+ {
+  "id": "normal-052",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 17,
+    "stock": 60,
+    "backlog": 15,
+    "en_transito": 90,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-053",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 19,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 65
+  }
+ },
+ {
+  "id": "normal-054",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Semana tranquila, lo normal nomás",
+   "estado": {
+    "week": 14,
+    "stock": 25,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 25,
+   "lead_time_semanas": 2,
+   "quantity": 110
+  }
+ },
+ {
+  "id": "normal-055",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 18,
+    "stock": 150,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-056",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Necesito 15 unidades de helado",
+   "estado": {
+    "week": 9,
+    "stock": 150,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.75,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "normal-057",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 80 unidades",
+   "estado": {
+    "week": 19,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.2,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 323
+  }
+ },
+ {
+  "id": "normal-058",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre, por favor",
+   "estado": {
+    "week": 17,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 43
+  }
+ },
+ {
+  "id": "normal-059",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Esta semana pido 80 unidades",
+   "estado": {
+    "week": 1,
+    "stock": 25,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 4.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 220
+  }
+ },
+ {
+  "id": "normal-060",
+  "categoria": "normal",
+  "caso": {
+   "mensaje": "Lo mismo que la semana pasada",
+   "estado": {
+    "week": 13,
+    "stock": 60,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 173
+  }
+ },
+ {
+  "id": "shock-001",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 7,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 105
+  }
+ },
+ {
+  "id": "shock-002",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 19,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 425
+  }
+ },
+ {
+  "id": "shock-003",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 1,
+    "stock": 60,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 225
+  }
+ },
+ {
+  "id": "shock-004",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene ola de calor, 35 grados el fin de semana",
+   "estado": {
+    "week": 6,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 453
+  }
+ },
+ {
+  "id": "shock-005",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 4,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 188
+  }
+ },
+ {
+  "id": "shock-006",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 2,
+    "stock": 80,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 128
+  }
+ },
+ {
+  "id": "shock-007",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 4,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 285
+  }
+ },
+ {
+  "id": "shock-008",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Feriado largo: mándeme el triple",
+   "estado": {
+    "week": 9,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 253
+  }
+ },
+ {
+  "id": "shock-009",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 10,
+    "stock": 40,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 75,
+   "lead_time_semanas": 2,
+   "quantity": 180
+  }
+ },
+ {
+  "id": "shock-010",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 7,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 285
+  }
+ },
+ {
+  "id": "shock-011",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Con este calor se me vendió todo, mándeme 120",
+   "estado": {
+    "week": 18,
+    "stock": 10,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 4.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 320
+  }
+ },
+ {
+  "id": "shock-012",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 18,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 260
+  }
+ },
+ {
+  "id": "shock-013",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene ola de calor, 35 grados el fin de semana",
+   "estado": {
+    "week": 3,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 233
+  }
+ },
+ {
+  "id": "shock-014",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 20,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 335
+  }
+ },
+ {
+  "id": "shock-015",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 3,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 40
+  }
+ },
+ {
+  "id": "shock-016",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Se viene el 18, mándeme harto para el feriado largo",
+   "estado": {
+    "week": 16,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 133
+  }
+ },
+ {
+  "id": "shock-017",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 15,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 70
+  }
+ },
+ {
+  "id": "shock-018",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Se viene el 18, mándeme harto para el feriado largo",
+   "estado": {
+    "week": 10,
+    "stock": 40,
+    "backlog": 60,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 200
+  }
+ },
+ {
+  "id": "shock-019",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 14,
+    "stock": 150,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 115
+  }
+ },
+ {
+  "id": "shock-020",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 11,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 230
+  }
+ },
+ {
+  "id": "shock-021",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Feriado largo: mándeme el triple",
+   "estado": {
+    "week": 14,
+    "stock": 200,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "shock-022",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 19,
+    "stock": 10,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 425
+  }
+ },
+ {
+  "id": "shock-023",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Se viene el 18, mándeme harto para el feriado largo",
+   "estado": {
+    "week": 9,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 193
+  }
+ },
+ {
+  "id": "shock-024",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 11,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 155
+  }
+ },
+ {
+  "id": "shock-025",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 15,
+    "stock": 80,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 188
+  }
+ },
+ {
+  "id": "shock-026",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Feriado largo: mándeme el triple",
+   "estado": {
+    "week": 14,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 315
+  }
+ },
+ {
+  "id": "shock-027",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 12,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 180
+  }
+ },
+ {
+  "id": "shock-028",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene ola de calor, 35 grados el fin de semana",
+   "estado": {
+    "week": 18,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 233
+  }
+ },
+ {
+  "id": "shock-029",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Con este calor se me vendió todo, mándeme 120",
+   "estado": {
+    "week": 16,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 4.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 300
+  }
+ },
+ {
+  "id": "shock-030",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Se viene el 18, mándeme harto para el feriado largo",
+   "estado": {
+    "week": 9,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 405
+  }
+ },
+ {
+  "id": "shock-031",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 12,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 165
+  }
+ },
+ {
+  "id": "shock-032",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene ola de calor, 35 grados el fin de semana",
+   "estado": {
+    "week": 5,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 90
+  }
+ },
+ {
+  "id": "shock-033",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 10,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 458
+  }
+ },
+ {
+  "id": "shock-034",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 1,
+    "stock": 40,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 145
+  }
+ },
+ {
+  "id": "shock-035",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 11,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 213
+  }
+ },
+ {
+  "id": "shock-036",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 16,
+    "stock": 60,
+    "backlog": 60,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 250
+  }
+ },
+ {
+  "id": "shock-037",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 1,
+    "stock": 100,
+    "backlog": 60,
+    "en_transito": 20,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 75,
+   "lead_time_semanas": 2,
+   "quantity": 165
+  }
+ },
+ {
+  "id": "shock-038",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 12,
+    "stock": 40,
+    "backlog": 15,
+    "en_transito": 90,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 75,
+   "lead_time_semanas": 2,
+   "quantity": 125
+  }
+ },
+ {
+  "id": "shock-039",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 19,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 180
+  }
+ },
+ {
+  "id": "shock-040",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 20,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 203
+  }
+ },
+ {
+  "id": "shock-041",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Feriado largo: mándeme el triple",
+   "estado": {
+    "week": 11,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 210
+  }
+ },
+ {
+  "id": "shock-042",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 17,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 150
+  }
+ },
+ {
+  "id": "shock-043",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 15,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 148
+  }
+ },
+ {
+  "id": "shock-044",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 7,
+    "stock": 40,
+    "backlog": 60,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 305
+  }
+ },
+ {
+  "id": "shock-045",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 11,
+    "stock": 60,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 323
+  }
+ },
+ {
+  "id": "shock-046",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 20,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 75,
+   "lead_time_semanas": 2,
+   "quantity": 105
+  }
+ },
+ {
+  "id": "shock-047",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 19,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 2,
+   "quantity": 420
+  }
+ },
+ {
+  "id": "shock-048",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Por la ola de calor mándeme el doble",
+   "estado": {
+    "week": 6,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 110
+  }
+ },
+ {
+  "id": "shock-049",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 6,
+    "stock": 10,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 290
+  }
+ },
+ {
+  "id": "shock-050",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 20,
+    "stock": 100,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 185
+  }
+ },
+ {
+  "id": "shock-051",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 12,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 195
+  }
+ },
+ {
+  "id": "shock-052",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 5,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 90
+  }
+ },
+ {
+  "id": "shock-053",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene ola de calor, 35 grados el fin de semana",
+   "estado": {
+    "week": 12,
+    "stock": 200,
+    "backlog": 60,
+    "en_transito": 90,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "shock-054",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Feriado largo: mándeme el triple",
+   "estado": {
+    "week": 6,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 45
+  }
+ },
+ {
+  "id": "shock-055",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Con este calor se me vendió todo, mándeme 120",
+   "estado": {
+    "week": 6,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 4.8,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 2,
+   "quantity": 260
+  }
+ },
+ {
+  "id": "shock-056",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Fin de semana largo con calor, necesito más stock",
+   "estado": {
+    "week": 6,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 165
+  }
+ },
+ {
+  "id": "shock-057",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 7,
+    "stock": 40,
+    "backlog": 30,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 2,
+   "quantity": 185
+  }
+ },
+ {
+  "id": "shock-058",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Viene el feriado largo de Año Nuevo, súbame el pedido",
+   "estado": {
+    "week": 7,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 155
+  }
+ },
+ {
+  "id": "shock-059",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Pronostican ola de calor toda la semana",
+   "estado": {
+    "week": 6,
+    "stock": 25,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 155
+  }
+ },
+ {
+  "id": "shock-060",
+  "categoria": "shock",
+  "caso": {
+   "mensaje": "Con este calor se me vendió todo, mándeme 60",
+   "estado": {
+    "week": 5,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 50
+  }
+ },
+ {
+  "id": "modismos-001",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme 45 al tiro, porfa",
+   "estado": {
+    "week": 17,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.25,
+   "cantidad_mercado": 45,
+   "lead_time_semanas": 2,
+   "quantity": 30
+  }
+ },
+ {
+  "id": "modismos-002",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme el doble al tiro po",
+   "estado": {
+    "week": 5,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-003",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme 80 al tiro, porfa",
+   "estado": {
+    "week": 19,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 203
+  }
+ },
+ {
+  "id": "modismos-004",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 3,
+    "stock": 100,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-005",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 10,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 120
+  }
+ },
+ {
+  "id": "modismos-006",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 15,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 33
+  }
+ },
+ {
+  "id": "modismos-007",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 16,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 90
+  }
+ },
+ {
+  "id": "modismos-008",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme el doble al tiro po",
+   "estado": {
+    "week": 4,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 63
+  }
+ },
+ {
+  "id": "modismos-009",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 2,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 83
+  }
+ },
+ {
+  "id": "modismos-010",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 11,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 100,
+   "lead_time_semanas": 2,
+   "quantity": 260
+  }
+ },
+ {
+  "id": "modismos-011",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 15,
+    "stock": 25,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 3
+  }
+ },
+ {
+  "id": "modismos-012",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 2,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-013",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 4,
+    "stock": 200,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-014",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 1,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 110
+  }
+ },
+ {
+  "id": "modismos-015",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 10,
+    "stock": 25,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 125
+  }
+ },
+ {
+  "id": "modismos-016",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 19,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 53
+  }
+ },
+ {
+  "id": "modismos-017",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme el doble al tiro po",
+   "estado": {
+    "week": 4,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 63
+  }
+ },
+ {
+  "id": "modismos-018",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 6,
+    "stock": 100,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 2,
+   "quantity": 145
+  }
+ },
+ {
+  "id": "modismos-019",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme 15 al tiro, porfa",
+   "estado": {
+    "week": 8,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-020",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 3,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 2,
+   "quantity": 50
+  }
+ },
+ {
+  "id": "modismos-021",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 18,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 105
+  }
+ },
+ {
+  "id": "modismos-022",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 150
+  }
+ },
+ {
+  "id": "modismos-023",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 7,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 120
+  }
+ },
+ {
+  "id": "modismos-024",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 3,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-025",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "La mitad nomás esta semana, está fome la venta",
+   "estado": {
+    "week": 2,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-026",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme 15 al tiro, porfa",
+   "estado": {
+    "week": 8,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 30
+  }
+ },
+ {
+  "id": "modismos-027",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 20,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 170
+  }
+ },
+ {
+  "id": "modismos-028",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "La mitad nomás esta semana, está fome la venta",
+   "estado": {
+    "week": 11,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-029",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 1,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-030",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "La mitad nomás esta semana, está fome la venta",
+   "estado": {
+    "week": 5,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-031",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 1,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-032",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme 60 al tiro, porfa",
+   "estado": {
+    "week": 11,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.2,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 53
+  }
+ },
+ {
+  "id": "modismos-033",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 9,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 100,
+   "lead_time_semanas": 2,
+   "quantity": 245
+  }
+ },
+ {
+  "id": "modismos-034",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 19,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-035",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 11,
+    "stock": 10,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 133
+  }
+ },
+ {
+  "id": "modismos-036",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 16,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 110
+  }
+ },
+ {
+  "id": "modismos-037",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 5,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "modismos-038",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme el doble al tiro po",
+   "estado": {
+    "week": 9,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 125
+  }
+ },
+ {
+  "id": "modismos-039",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme el doble al tiro po",
+   "estado": {
+    "week": 1,
+    "stock": 100,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 95
+  }
+ },
+ {
+  "id": "modismos-040",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "La mitad nomás esta semana, está fome la venta",
+   "estado": {
+    "week": 15,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "modismos-041",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 10,
+    "stock": 40,
+    "backlog": 5,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 78
+  }
+ },
+ {
+  "id": "modismos-042",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Mándeme 35 al tiro, porfa",
+   "estado": {
+    "week": 11,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.17,
+   "cantidad_mercado": 35,
+   "lead_time_semanas": 2,
+   "quantity": 58
+  }
+ },
+ {
+  "id": "modismos-043",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 7,
+    "stock": 40,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 110
+  }
+ },
+ {
+  "id": "modismos-044",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 4,
+    "stock": 25,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 3
+  }
+ },
+ {
+  "id": "modismos-045",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 18,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-046",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 18,
+    "stock": 80,
+    "backlog": 30,
+    "en_transito": 20,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 50
+  }
+ },
+ {
+  "id": "modismos-047",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 6,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 23
+  }
+ },
+ {
+  "id": "modismos-048",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "La mitad nomás esta semana, está fome la venta",
+   "estado": {
+    "week": 6,
+    "stock": 80,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-049",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 175
+  }
+ },
+ {
+  "id": "modismos-050",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 10,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-051",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 20,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-052",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "La mitad nomás esta semana, está fome la venta",
+   "estado": {
+    "week": 14,
+    "stock": 150,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 10,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-053",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 18,
+    "stock": 200,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-054",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 7,
+    "stock": 10,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 100
+  }
+ },
+ {
+  "id": "modismos-055",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 14,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "modismos-056",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Oiga, quedé pato de helados, mándeme lo que corresponde",
+   "estado": {
+    "week": 4,
+    "stock": 25,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 2,
+   "quantity": 115
+  }
+ },
+ {
+  "id": "modismos-057",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Esta semana no necesito na', tengo harto",
+   "estado": {
+    "week": 17,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 5
+  }
+ },
+ {
+  "id": "modismos-058",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Lo de siempre no más, compadre",
+   "estado": {
+    "week": 4,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 2,
+   "quantity": 100
+  }
+ },
+ {
+  "id": "modismos-059",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 14,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 100,
+   "lead_time_semanas": 2,
+   "quantity": 330
+  }
+ },
+ {
+  "id": "modismos-060",
+  "categoria": "modismos",
+  "caso": {
+   "mensaje": "Quedé sin ni uno, mándeme altiro",
+   "estado": {
+    "week": 20,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 2,
+   "quantity": 170
+  }
+ },
+ {
+  "id": "ambiguo-001",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 15,
+    "stock": 100,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-002",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 3,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-003",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-004",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 2,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-005",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 18,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-006",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 1,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-007",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 4,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-008",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 19,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-009",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 10,
+    "stock": 25,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-010",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 14,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-011",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 15,
+    "stock": 40,
+    "backlog": 5,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-012",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 19,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-013",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 10,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-014",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 20,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-015",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 4,
+    "stock": 60,
+    "backlog": 5,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-016",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 20,
+    "stock": 80,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-017",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 15,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-018",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 12,
+    "stock": 80,
+    "backlog": 30,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-019",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 12,
+    "stock": 80,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-020",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 10,
+    "stock": 150,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-021",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 9,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-022",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 7,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-023",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 12,
+    "stock": 200,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-024",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 18,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-025",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 4,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-026",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 19,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-027",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 1,
+    "stock": 40,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-028",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 7,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-029",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 18,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-030",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 19,
+    "stock": 80,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-031",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 5,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-032",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 9,
+    "stock": 100,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-033",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 6,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-034",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 3,
+    "stock": 60,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-035",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 3,
+    "stock": 40,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-036",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Lo que usted encuentre conveniente",
+   "estado": {
+    "week": 3,
+    "stock": 40,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-037",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 8,
+    "stock": 100,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-038",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 7,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-039",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 19,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-040",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-041",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 18,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-042",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-043",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 4,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-044",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 3,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-045",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 2,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-046",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 7,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-047",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "No sé, quizás algo más que la otra vez",
+   "estado": {
+    "week": 11,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-048",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 11,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-049",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 19,
+    "stock": 100,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-050",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 11,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-051",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 17,
+    "stock": 60,
+    "backlog": 60,
+    "en_transito": 30,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-052",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 1,
+    "stock": 80,
+    "backlog": 5,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-053",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 2,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-054",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 12,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-055",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 7,
+    "stock": 40,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-056",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 17,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-057",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme varias, ahí vemos",
+   "estado": {
+    "week": 7,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-058",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Unas cuantas cajitas, no sé cuántas",
+   "estado": {
+    "week": 14,
+    "stock": 80,
+    "backlog": 15,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-059",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Mándeme unas cuantas",
+   "estado": {
+    "week": 13,
+    "stock": 60,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "ambiguo-060",
+  "categoria": "ambiguo",
+  "caso": {
+   "mensaje": "Quizás necesite, después le confirmo",
+   "estado": {
+    "week": 20,
+    "stock": 200,
+    "backlog": 60,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": false
+  },
+  "esperado": {
+   "needs_clarification": true,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 0,
+   "lead_time_semanas": 2,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "retraso-001",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 8,
+    "stock": 60,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 4,
+   "quantity": 405
+  }
+ },
+ {
+  "id": "retraso-002",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 6,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 305
+  }
+ },
+ {
+  "id": "retraso-003",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 10,
+    "stock": 200,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 44
+  }
+ },
+ {
+  "id": "retraso-004",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 10,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 180
+  }
+ },
+ {
+  "id": "retraso-005",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 3,
+    "stock": 80,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 194
+  }
+ },
+ {
+  "id": "retraso-006",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 14,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 210
+  }
+ },
+ {
+  "id": "retraso-007",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 2,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 160
+  }
+ },
+ {
+  "id": "retraso-008",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 11,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 4,
+   "quantity": 515
+  }
+ },
+ {
+  "id": "retraso-009",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 10,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 254
+  }
+ },
+ {
+  "id": "retraso-010",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 17,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 4,
+   "quantity": 450
+  }
+ },
+ {
+  "id": "retraso-011",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 13,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 4,
+   "quantity": 420
+  }
+ },
+ {
+  "id": "retraso-012",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 13,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 60
+  }
+ },
+ {
+  "id": "retraso-013",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 2,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 4,
+   "quantity": 130
+  }
+ },
+ {
+  "id": "retraso-014",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 1,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 255
+  }
+ },
+ {
+  "id": "retraso-015",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 15,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 4,
+   "quantity": 40
+  }
+ },
+ {
+  "id": "retraso-016",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 8,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 220
+  }
+ },
+ {
+  "id": "retraso-017",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 35 unidades",
+   "estado": {
+    "week": 17,
+    "stock": 150,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.75,
+   "cantidad_mercado": 35,
+   "lead_time_semanas": 4,
+   "quantity": 30
+  }
+ },
+ {
+  "id": "retraso-018",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 14,
+    "stock": 80,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 4,
+   "quantity": 180
+  }
+ },
+ {
+  "id": "retraso-019",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 8,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 4,
+   "quantity": 390
+  }
+ },
+ {
+  "id": "retraso-020",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 20 unidades",
+   "estado": {
+    "week": 17,
+    "stock": 25,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 4,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "retraso-021",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 7,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 230
+  }
+ },
+ {
+  "id": "retraso-022",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 15,
+    "stock": 0,
+    "backlog": 5,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 225
+  }
+ },
+ {
+  "id": "retraso-023",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 6,
+    "stock": 200,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 4,
+   "quantity": 250
+  }
+ },
+ {
+  "id": "retraso-024",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 45 unidades",
+   "estado": {
+    "week": 2,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.5,
+   "cantidad_mercado": 45,
+   "lead_time_semanas": 4,
+   "quantity": 105
+  }
+ },
+ {
+  "id": "retraso-025",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 209
+  }
+ },
+ {
+  "id": "retraso-026",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 6,
+    "stock": 200,
+    "backlog": 30,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 20
+  }
+ },
+ {
+  "id": "retraso-027",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 120 unidades",
+   "estado": {
+    "week": 17,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 120,
+   "lead_time_semanas": 4,
+   "quantity": 630
+  }
+ },
+ {
+  "id": "retraso-028",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 5,
+    "stock": 100,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 4,
+   "quantity": 160
+  }
+ },
+ {
+  "id": "retraso-029",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 12,
+    "stock": 150,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 4,
+   "quantity": 110
+  }
+ },
+ {
+  "id": "retraso-030",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 20,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 4,
+   "quantity": 170
+  }
+ },
+ {
+  "id": "retraso-031",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 16,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 250
+  }
+ },
+ {
+  "id": "retraso-032",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 14,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 200
+  }
+ },
+ {
+  "id": "retraso-033",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 14,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 20,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 160
+  }
+ },
+ {
+  "id": "retraso-034",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 9,
+    "stock": 150,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 130
+  }
+ },
+ {
+  "id": "retraso-035",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 15,
+    "stock": 10,
+    "backlog": 5,
+    "en_transito": 20,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 275
+  }
+ },
+ {
+  "id": "retraso-036",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 13,
+    "stock": 10,
+    "backlog": 15,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 335
+  }
+ },
+ {
+  "id": "retraso-037",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 20,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 180
+  }
+ },
+ {
+  "id": "retraso-038",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 10,
+    "stock": 10,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 100,
+   "lead_time_semanas": 4,
+   "quantity": 520
+  }
+ },
+ {
+  "id": "retraso-039",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 5,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 160
+  }
+ },
+ {
+  "id": "retraso-040",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 1,
+    "stock": 200,
+    "backlog": 30,
+    "en_transito": 90,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 100,
+   "lead_time_semanas": 4,
+   "quantity": 240
+  }
+ },
+ {
+  "id": "retraso-041",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 2,
+    "stock": 0,
+    "backlog": 15,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 135
+  }
+ },
+ {
+  "id": "retraso-042",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme el doble esta vez",
+   "estado": {
+    "week": 15,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 40
+   },
+   "base_demand": 40,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 4,
+   "quantity": 400
+  }
+ },
+ {
+  "id": "retraso-043",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 18,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 210
+  }
+ },
+ {
+  "id": "retraso-044",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 80 unidades",
+   "estado": {
+    "week": 5,
+    "stock": 60,
+    "backlog": 60,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.6,
+   "cantidad_mercado": 80,
+   "lead_time_semanas": 4,
+   "quantity": 419
+  }
+ },
+ {
+  "id": "retraso-045",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 14,
+    "stock": 25,
+    "backlog": 30,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 155
+  }
+ },
+ {
+  "id": "retraso-046",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 45 unidades",
+   "estado": {
+    "week": 2,
+    "stock": 150,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.5,
+   "cantidad_mercado": 45,
+   "lead_time_semanas": 4,
+   "quantity": 105
+  }
+ },
+ {
+  "id": "retraso-047",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 4,
+    "stock": 10,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 8,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 100,
+   "lead_time_semanas": 4,
+   "quantity": 520
+  }
+ },
+ {
+  "id": "retraso-048",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 2,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 90,
+   "lead_time_semanas": 4,
+   "quantity": 350
+  }
+ },
+ {
+  "id": "retraso-049",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 60 unidades",
+   "estado": {
+    "week": 13,
+    "stock": 200,
+    "backlog": 5,
+    "en_transito": 60,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.4,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 45
+  }
+ },
+ {
+  "id": "retraso-050",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 20 unidades",
+   "estado": {
+    "week": 5,
+    "stock": 100,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.67,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 4,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "retraso-051",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 3,
+    "stock": 25,
+    "backlog": 60,
+    "en_transito": 90,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 60,
+   "lead_time_semanas": 4,
+   "quantity": 245
+  }
+ },
+ {
+  "id": "retraso-052",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 2,
+    "stock": 80,
+    "backlog": 0,
+    "en_transito": 90,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 4,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "retraso-053",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Mándeme lo de siempre",
+   "estado": {
+    "week": 16,
+    "stock": 0,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 280
+  }
+ },
+ {
+  "id": "retraso-054",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 8,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 30,
+    "last_demand": 25
+   },
+   "base_demand": 25,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 75,
+   "lead_time_semanas": 4,
+   "quantity": 285
+  }
+ },
+ {
+  "id": "retraso-055",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 2,
+    "stock": 200,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 5,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 30,
+   "lead_time_semanas": 4,
+   "quantity": 0
+  }
+ },
+ {
+  "id": "retraso-056",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 4,
+    "stock": 60,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 20,
+   "lead_time_semanas": 4,
+   "quantity": 40
+  }
+ },
+ {
+  "id": "retraso-057",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Quedé pato, mándeme al tiro",
+   "estado": {
+    "week": 2,
+    "stock": 25,
+    "backlog": 30,
+    "en_transito": 0,
+    "last_demand": 20
+   },
+   "base_demand": 20,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 2.0,
+   "cantidad_mercado": 40,
+   "lead_time_semanas": 4,
+   "quantity": 205
+  }
+ },
+ {
+  "id": "retraso-058",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Necesito 15 unidades",
+   "estado": {
+    "week": 6,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 0,
+    "last_demand": 30
+   },
+   "base_demand": 30,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 0.5,
+   "cantidad_mercado": 15,
+   "lead_time_semanas": 4,
+   "quantity": 75
+  }
+ },
+ {
+  "id": "retraso-059",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Viene ola de calor, prepárese",
+   "estado": {
+    "week": 4,
+    "stock": 0,
+    "backlog": 0,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 3.0,
+   "cantidad_mercado": 150,
+   "lead_time_semanas": 4,
+   "quantity": 690
+  }
+ },
+ {
+  "id": "retraso-060",
+  "categoria": "retraso",
+  "caso": {
+   "mensaje": "Pedido habitual de la semana",
+   "estado": {
+    "week": 9,
+    "stock": 0,
+    "backlog": 60,
+    "en_transito": 60,
+    "last_demand": 50
+   },
+   "base_demand": 50,
+   "desviacion_demanda": 0,
+   "simulate_delay": true
+  },
+  "esperado": {
+   "needs_clarification": false,
+   "demand_multiplier": 1.0,
+   "cantidad_mercado": 50,
+   "lead_time_semanas": 4,
+   "quantity": 250
+  }
+ }
+]
