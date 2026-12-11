@@ -1,0 +1,66 @@
+{
+  "ejecuciones": 900,
+  "casos": 300,
+  "corridas": [
+    1,
+    2,
+    3
+  ],
+  "acierto_pct": {
+    "interpretacion": 100.0,
+    "calculo": 100.0,
+    "estructura": 100.0,
+    "todos": 100.0
+  },
+  "por_categoria": {
+    "ambiguo": {
+      "n": 180,
+      "interpretacion": 100.0,
+      "calculo": 100.0,
+      "estructura": 100.0,
+      "todos": 100.0
+    },
+    "modismos": {
+      "n": 180,
+      "interpretacion": 100.0,
+      "calculo": 100.0,
+      "estructura": 100.0,
+      "todos": 100.0
+    },
+    "normal": {
+      "n": 180,
+      "interpretacion": 100.0,
+      "calculo": 100.0,
+      "estructura": 100.0,
+      "todos": 100.0
+    },
+    "retraso": {
+      "n": 180,
+      "interpretacion": 100.0,
+      "calculo": 100.0,
+      "estructura": 100.0,
+      "todos": 100.0
+    },
+    "shock": {
+      "n": 180,
+      "interpretacion": 100.0,
+      "calculo": 100.0,
+      "estructura": 100.0,
+      "todos": 100.0
+    }
+  },
+  "por_corrida_todos_pct": {
+    "1": 100.0,
+    "2": 100.0,
+    "3": 100.0
+  },
+  "latencia_ms": {
+    "promedio": 7774.1,
+    "p95": 11951.2
+  },
+  "fallo_mercado_pct": 0.0,
+  "fallback_pct": 80.0,
+  "tokens_total": 1112013,
+  "costo_estimado_usd": 0.556,
+  "supuesto_precio_usd_1m_tokens": 0.5
+}
