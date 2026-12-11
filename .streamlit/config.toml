@@ -1,0 +1,17 @@
+# Paleta Látigo, regla 60-30-10: fondo claro (60), teal (30), mostaza solo en acentos (10)
+[theme]
+base = "light"
+backgroundColor = "#F4F9F8"
+secondaryBackgroundColor = "#DDEEEC"
+textColor = "#1E4342"
+primaryColor = "#E6AA4A"
+# Monitor externo del stand: se lee a 1-2 m
+baseFontSize = 18
+# Las cajas informativas (st.info) usan el azul de Streamlit: se pasan al teal de la paleta
+blueColor = "#53AEA4"
+blueBackgroundColor = "#DDEEEC"
+blueTextColor = "#1E4342"
+# Misma familia que el póster: Barlow en el cuerpo, Barlow Condensed en títulos, JetBrains Mono en código
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap, monospace"

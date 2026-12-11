@@ -1,6 +1,7 @@
 """DistributorAgent (nivel 2): lee el estado, despacha y decide la compra."""
 from agentes import analytics, llm
 from agentes.clientes import Cliente
+from tools.inventario import demanda_planificada
 
 AGENTE = "DistributorAgent"
 INSTRUCCION = """Eres DistributorAgent de una distribuidora de congelados. Te entregan una
@@ -42,10 +43,12 @@ def comprar(api: Cliente, cantidad: int, lead_time: int, sku: str) -> dict:
 def decidir_compra(mensaje: str, demanda: float, lead_time: int, estado: dict,
                    demanda_base: int, desviacion: float = 0.0) -> dict:
     ajuste = analytics.ajustar(mensaje, demanda, lead_time)
+    plan = demanda_planificada(ajuste["demanda_semanal"], demanda_base)
     calculo = analytics.recomendar(
-        ajuste["demanda_semanal"], desviacion, ajuste["lead_time_semanas"],
+        plan, desviacion, ajuste["lead_time_semanas"],
         estado["stock"], estado["en_transito"], estado["backlog"], demanda_base,
     )
+    calculo["demanda_planificada"] = round(plan, 2)
     return {"ajuste": ajuste, "calculo": calculo}
 
 

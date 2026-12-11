@@ -1,4 +1,4 @@
-# Agentes de ChainTwin AI
+# Agentes de Látigo
 
 ## Quién hace qué
 
@@ -45,6 +45,9 @@ fábrica; lo confirmado queda en `parsed.confirmed_qty`.
 
 - Multiplicadores sin número: ola de calor o feriado largo = 3, sin stock = 2.
 - Política estática: pedir siempre la demanda normal.
+- Pronóstico para la compra: 30 % la demanda de la semana y 70 % la demanda normal
+  (`demanda_planificada` en `tools/inventario.py`). Proyectar un shock puntual a
+  todo el plazo amplificaba el efecto látigo; el Golden Set usa la misma fórmula.
 - Desviación de la demanda = 0 y lead time = 2 si el caso no los trae.
 - Demanda normal de la ronda: `CHAINTWIN_BASE_DEMAND` (30).
 

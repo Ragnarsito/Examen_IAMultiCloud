@@ -1,1 +1,1 @@
-﻿# ChainTwin AI - Examen IA MultiCloud (UAI)
+﻿# Látigo - Examen IA MultiCloud (UAI)

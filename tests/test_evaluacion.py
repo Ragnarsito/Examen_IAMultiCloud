@@ -3,7 +3,7 @@ from collections import Counter
 
 from evaluacion.generar import generar
 from evaluacion.metricas import evaluar, resumir
-from tools.inventario import calcular_pedido
+from tools.inventario import calcular_pedido, demanda_planificada
 
 
 def salida_ok(item, **cambios):
@@ -34,7 +34,7 @@ class TestGoldenSet(unittest.TestCase):
                 self.assertEqual(e["quantity"], 0)
                 continue
             est = k["estado"]
-            q = calcular_pedido(e["cantidad_mercado"], k["desviacion_demanda"], e["lead_time_semanas"],
+            q = calcular_pedido(demanda_planificada(e["cantidad_mercado"], k["base_demand"]), k["desviacion_demanda"], e["lead_time_semanas"],
                                 est["stock"], est["en_transito"], est["backlog"])["cantidad_recomendada"]
             self.assertEqual(e["quantity"], q, c["id"])
 

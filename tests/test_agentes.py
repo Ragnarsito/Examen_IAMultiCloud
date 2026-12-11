@@ -9,7 +9,7 @@ import httpx
 from agentes import analytics, clientes, llm
 from agentes.decidir import decidir
 from agentes.orchestrator import ronda
-from tools.inventario import calcular_pedido
+from tools.inventario import calcular_pedido, demanda_planificada
 
 
 def privada(llamadas):
@@ -44,7 +44,7 @@ class TestDecidir(unittest.TestCase):
 
     def test_cantidad_sale_de_la_tool(self):
         r = decidir(self.CASO, privada([]), gcp([]))
-        esperado = calcular_pedido(90, 0, 2, 80, 0, 0)["cantidad_recomendada"]
+        esperado = calcular_pedido(demanda_planificada(90, 30), 0, 2, 80, 0, 0)["cantidad_recomendada"]
         self.assertEqual(r["quantity"], esperado)
         self.assertEqual(r["tokens"], 10)
         self.assertTrue(r["fallback_used"])  # sin Azure queda marcado

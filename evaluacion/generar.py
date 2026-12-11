@@ -11,7 +11,7 @@ import json
 import random
 from pathlib import Path
 
-from tools.inventario import calcular_pedido
+from tools.inventario import calcular_pedido, demanda_planificada
 
 SEMILLA = 2026
 POR_CATEGORIA = 60
@@ -102,7 +102,7 @@ def _caso(rng: random.Random, categoria: str, i: int) -> dict:
     else:
         cantidad_mercado = explicita if explicita is not None else int(round(base * multiplicador))
         mult = round(cantidad_mercado / base, 2) if explicita is not None else multiplicador
-        cantidad = calcular_pedido(cantidad_mercado, desviacion, lead_time, estado["stock"],
+        cantidad = calcular_pedido(demanda_planificada(cantidad_mercado, base), desviacion, lead_time, estado["stock"],
                                    estado["en_transito"], estado["backlog"])["cantidad_recomendada"]
     return {
         "id": f"{categoria}-{i:03d}",

@@ -20,7 +20,7 @@ db_lock = threading.Lock()
 api_key_header = APIKeyHeader(name="X-PRIVATE-API-Key", auto_error=False)
 
 app = FastAPI(
-    title="ChainTwin AI - API Privada de Distribuidora",
+    title="Látigo - API Privada de Distribuidora",
     description="API REST transaccional privada (Azure / Disco local con SQLite WAL + BEGIN IMMEDIATE).",
     version="2.0.0",
 )
@@ -190,7 +190,7 @@ class ResetRequest(BaseModel):
 
 @app.get("/health")
 def health_check():
-    return {"status": "healthy", "service": "ChainTwin-Private-API"}
+    return {"status": "healthy", "service": "Latigo-Private-API"}
 
 
 @app.get("/state", dependencies=[Depends(verify_private_key)])

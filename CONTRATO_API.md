@@ -1,4 +1,4 @@
-# Contrato API Fijo — ChainTwin AI
+# Contrato API Fijo — Látigo
 
 ## 1. API Privada (Azure / Entorno Privado · carpeta `api/`)
 - **Header obligatorio:** `X-PRIVATE-API-Key`

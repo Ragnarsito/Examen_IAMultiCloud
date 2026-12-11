@@ -99,7 +99,7 @@ def ronda(mensaje: str, atraso: bool = False, avanzar: bool = False,
 
 
 if __name__ == "__main__":
-    p = argparse.ArgumentParser(description="Ejecuta una semana de ChainTwin")
+    p = argparse.ArgumentParser(description="Ejecuta una semana de Látigo")
     p.add_argument("mensaje")
     p.add_argument("--atraso", action="store_true", help="la fabrica se atrasa")
     p.add_argument("--avanzar", action="store_true", help="pasa a la semana siguiente")

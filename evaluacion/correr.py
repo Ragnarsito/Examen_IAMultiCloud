@@ -71,7 +71,7 @@ def _levantar_apis(n: int, puerto_base: int, python_api: str) -> list:
 
 
 def main() -> None:
-    p = argparse.ArgumentParser(description="Corre el Golden Set de ChainTwin")
+    p = argparse.ArgumentParser(description="Corre el Golden Set de Látigo")
     p.add_argument("--corridas", type=int, default=3)
     p.add_argument("--casos", type=int, default=0, help="limitar a los primeros N casos (0 = todos)")
     p.add_argument("--categoria", help="solo una categoria")

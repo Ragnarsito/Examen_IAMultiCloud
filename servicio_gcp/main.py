@@ -14,7 +14,7 @@ GCP_API_KEY = os.getenv("CHAINTWIN_GCP_API_KEY", "dev-external-gcp-key-2026")
 api_key_header = APIKeyHeader(name="X-GCP-API-Key", auto_error=False)
 
 app = FastAPI(
-    title="ChainTwin AI - Servicio Externo B2B (GCP Cloud Run)",
+    title="Látigo - Servicio Externo B2B (GCP Cloud Run)",
     description="Entorno externo desacoplado (MarketAgent y FactoryAgent). Sin acceso a BD privada.",
     version="1.0.0",
 )
@@ -45,7 +45,7 @@ class FactoryProduceRequest(BaseModel):
 
 @app.get("/health")
 def health_check():
-    return {"status": "healthy", "service": "ChainTwin-GCP-External-B2B"}
+    return {"status": "healthy", "service": "Latigo-GCP-External-B2B"}
 
 
 @app.post("/market/interpret", dependencies=[Depends(verify_gcp_key)])

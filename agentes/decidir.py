@@ -11,7 +11,7 @@ Formato del caso (solo "mensaje" es obligatorio):
 }
 La cantidad se calcula con el estado del caso, sin registrar ni despachar antes el
 pedido del minorista. Referencia equivalente:
-calcular_pedido(demanda, desviacion, lead_time, stock, en_transito, backlog)
+calcular_pedido(demanda_planificada(demanda, base), desviacion, lead_time, stock, en_transito, backlog)
 """
 import time
 
@@ -101,6 +101,7 @@ def decidir(caso: dict, transporte_privado=None, transporte_gcp=None) -> dict:
         return terminar()
     salida["quantity"] = calculo["cantidad_recomendada"]
     salida["parsed"]["politica_estatica"] = calculo["politica_estatica"]
+    salida["parsed"]["demanda_planificada"] = calculo["demanda_planificada"]
 
     if salida["quantity"] > 0:
         try:

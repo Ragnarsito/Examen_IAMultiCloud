@@ -1,6 +1,6 @@
 import unittest
 
-from tools.inventario import calcular_pedido
+from tools.inventario import calcular_pedido, demanda_planificada
 
 
 class TestCalcularPedido(unittest.TestCase):
@@ -18,6 +18,10 @@ class TestCalcularPedido(unittest.TestCase):
 
     def test_negativo_es_error(self):
         self.assertIn("error", calcular_pedido(-1, 0, 2, 0, 0, 0))
+
+    def test_shock_puntual_se_suaviza(self):
+        self.assertAlmostEqual(demanda_planificada(90, 30), 48.0)
+        self.assertEqual(demanda_planificada(30, 30), 30)
 
 
 if __name__ == "__main__":
